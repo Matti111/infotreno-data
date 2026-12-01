@@ -1,8 +1,8 @@
 {
  "source": "Commissione di Garanzia Sciopero - cgsse.it",
- "updated": "2026-11-24T16:58:18Z",
- "from": "2026-11-24",
- "to": "2027-02-22",
+ "updated": "2026-12-01T09:00:13Z",
+ "from": "2026-12-01",
+ "to": "2027-03-01",
  "strikes": [
   {
    "id": 381488,
@@ -67,6 +67,22 @@
    "notes": "",
    "status": "Attivo",
    "declared": "2026-11-22"
+  },
+  {
+   "id": 383710,
+   "url": "https://cgsse.it/calendario-scioperi/dettaglio-sciopero/383710",
+   "dateStart": "2027-01-10",
+   "dateEnd": "2027-01-10",
+   "sector": "Trasporto ferroviario",
+   "company": "GRUPPO FSI, RFI",
+   "scope": "Nazionale",
+   "area": "",
+   "time": "intera giornata",
+   "hours": "24.00",
+   "unions": "Assemblea Nazionale Lavoratori Manutenzione",
+   "notes": "",
+   "status": "Attivo",
+   "declared": "2026-11-30"
   },
   {
    "id": 383459,
