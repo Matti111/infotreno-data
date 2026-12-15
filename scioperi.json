@@ -1,8 +1,8 @@
 {
  "source": "Commissione di Garanzia Sciopero - cgsse.it",
- "updated": "2026-12-14T16:00:22Z",
- "from": "2026-12-14",
- "to": "2027-03-14",
+ "updated": "2026-12-15T09:00:21Z",
+ "from": "2026-12-15",
+ "to": "2027-03-15",
  "strikes": [
   {
    "id": 383457,
@@ -131,6 +131,22 @@
    "notes": "",
    "status": "Revocato in data 14/12/2026",
    "declared": "2026-12-09"
+  },
+  {
+   "id": 383958,
+   "url": "https://cgsse.it/calendario-scioperi/dettaglio-sciopero/383958",
+   "dateStart": "2027-01-22",
+   "dateEnd": "2027-01-22",
+   "sector": "Trasporto ferroviario",
+   "company": "RFI",
+   "scope": "Regionale",
+   "area": "VENETO",
+   "time": "dalle ore 09.01 alle ore 17.00",
+   "hours": "8.00",
+   "unions": "Fit Cisl",
+   "notes": "PERSONALE DEL SETTORE CIRCOLAZIONE E SETTORE UFFICI,",
+   "status": "Attivo",
+   "declared": "2026-12-14"
   },
   {
    "id": 383850,
