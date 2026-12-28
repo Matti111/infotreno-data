@@ -1,8 +1,8 @@
 {
  "source": "Commissione di Garanzia Sciopero - cgsse.it",
- "updated": "2026-12-22T16:00:17Z",
- "from": "2026-12-22",
- "to": "2027-03-22",
+ "updated": "2026-12-28T16:00:20Z",
+ "from": "2026-12-28",
+ "to": "2027-03-28",
  "strikes": [
   {
    "id": 383710,
@@ -111,9 +111,9 @@
    "area": "SICILIA",
    "time": "dalle ore 9.01 alle ore 17.00",
    "hours": "8.00",
-   "unions": "Filt Cgil Fit Cisl Uiltrasporti Ugl Ferrovieri Fast Confsal Orsa Ferrovie",
-   "notes": "",
-   "status": "Attivo",
+   "unions": "Filt Cgil Data di revoca 28/12/2026 Fit Cisl Data di revoca 28/12/2026 Uiltrasporti Data di revoca 28/12/2026 Ugl Ferrovieri Data di revoca 28/12/2026 Fast Confsal Data di revoca 28/12/2026 Orsa Ferrovie Data di revoca 28/12/2026",
+   "notes": "ADEGUAMENTO P13D CGS",
+   "status": "Revocato in data 28/12/2026",
    "declared": "2026-12-07"
   },
   {
@@ -131,6 +131,22 @@
    "notes": "TUTTO IL PERSONALE DIPENDENTE DI RFI S.P.A. APPARTENENTE ALLA STRUTTURA CIRCOLAZIONE E ORARIO AREA ROMA (COA ROMA), SALA CIRCOLAZIONE E RETICOLO TERRITORIALE",
    "status": "Attivo",
    "declared": "2026-12-14"
+  },
+  {
+   "id": 384122,
+   "url": "https://cgsse.it/calendario-scioperi/dettaglio-sciopero/384122",
+   "dateStart": "2027-02-12",
+   "dateEnd": "2027-02-12",
+   "sector": "Trasporto ferroviario",
+   "company": "TRENITALIA",
+   "scope": "Regionale",
+   "area": "SICILIA",
+   "time": "dalle ore 9.01 alle ore 17.00",
+   "hours": "8.00",
+   "unions": "Filt Cgil Fit Cisl Uiltrasporti Ugl Ferrovieri Fast Confsal Orsa Ferrovie",
+   "notes": "",
+   "status": "Attivo",
+   "declared": "2026-12-28"
   }
  ]
 }
